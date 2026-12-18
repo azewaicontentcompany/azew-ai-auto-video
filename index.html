@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AZEW AI AUTO VIDEO</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101426;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 35px 15px;
+      background: #192440;
+    }
+    h1 { color: #65d9ff; }
+    main {
+      max-width: 650px;
+      margin: 35px auto;
+      padding: 20px;
+    }
+    textarea, button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-sizing: border-box;
+    }
+    textarea {
+      min-height: 120px;
+      background: #202c45;
+      color: white;
+      border: 1px solid #52617d;
+    }
+    button {
+      background: #087dff;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #output {
+      background: #202c45;
+      padding: 20px;
+      border-radius: 8px;
+      white-space: pre-wrap;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AZEW AI AUTO VIDEO</h1>
+    <p>AI Powered Video Creation Platform</p>
+  </header>
+
+  <main>
+    <h2>AI Script Generator</h2>
+    <p>Masukkan ide video Anda:</p>
+
+    <textarea id="idea"
+      placeholder="Contoh: Teknologi AI masa depan"></textarea>
+
+    <button onclick="generateScript()">
+      BUAT IDE NASKAH
+    </button>
+
+    <h3>Hasil Naskah</h3>
+    <div id="output">
+      Hasil akan muncul di sini.
+    </div>
+  </main>
+
+  <script>
+    function generateScript() {
+      const idea = document.getElementById("idea").value.trim();
+
+      if (!idea) {
+        alert("Masukkan ide video terlebih dahulu!");
+        return;
+      }
+
+      document.getElementById("output").textContent =
+        "JUDUL: " + idea +
+        "\n\nPEMBUKA:\nPernahkah Anda membayangkan " + idea + "?" +
+        "\n\nISI:\nMari kita mengenal lebih jauh tentang " + idea +
+        ". Ini adalah topik menarik yang layak kita pelajari." +
+        "\n\nPENUTUP:\nJangan lupa ikuti AZEW AI untuk informasi menarik lainnya!";
+    }
+  </script>
+</body>
+</html>
